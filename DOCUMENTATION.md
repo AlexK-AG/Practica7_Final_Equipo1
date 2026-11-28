@@ -4,6 +4,7 @@
 
 - Se preparó el proyecto para versionar escenas, scripts, recursos y bibliotecas de SQLite. Godot omite la importación automática de los modelos originales del kit porque el juego usa los modelos preparados de `assets/models/`; se conservan los originales y las texturas. Los AAR genéricos de Godot se recuperan de sus plantillas oficiales para reconstruir el APK con Gradle. El repositorio conserva el manifiesto y la plantilla personalizada.
 - Se añadió una galería de 16 fotogramas de Godot con menús, niveles, enemigos, disparo, daño, estasis y salto. Las dos vistas móviles se capturaron en el modo táctil de escritorio con un perfil de prueba.
+- Se fijaron saltos LF para escenas y recursos de texto para preservar las cadenas multilínea al descargar o clonar el proyecto en Windows.
 
 ## Ergonomía y acciones adicionales para móvil — 29 de octubre de 2026
 - El grupo táctil inferior derecho centra FUEGO (104 px) y coloca salto, cuchillo, granada, recarga, carrera, cambio de arma y mira alrededor con blancos secundarios de 76 px. Cambio de arma se muestra con dos armas equipadas; MIRA solo con el arma de precisión y conmuta su zoom a 0,5×. PC conserva su comportamiento.

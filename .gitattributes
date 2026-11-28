@@ -1,0 +1,3 @@
+# Preserve the contents of multiline strings in Godot text resources.
+*.tscn text eol=lf
+*.tres text eol=lf
