@@ -310,3 +310,9 @@ Las misiones finales incluyen defensa del hangar durante **120 s** con una carga
 atacable de **150 PV**, refuerzos agrupados y cuatro cajas de munición (nivel 8),
 y transporte de carga desde la sala inicial hasta la última, con tres cajas de
 munición y refuerzos durante el regreso/traslado (nivel 9).
+
+## INTEGRANTES
+
+- **Aguilera Correa Alexis Kaleb**
+- **Luquin Gonzalez Jose Ernesto**
+- **Hernandez Huizar Brian Abraham**
